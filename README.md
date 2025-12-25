@@ -1,5 +1,5 @@
 <h1 align="center">
-  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=600&lines=Hey+%F0%9F%91%8B+I'm+Anmol+Patel;Senior+Software+Engineer;Building+Scalable+Distributed+Systems;4%2B+Years+of+Engineering+Excellence" alt="Typing SVG" />
+  <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=600&size=28&duration=3000&pause=1000&color=6366F1&center=true&vCenter=true&random=false&width=700&lines=Hey+%F0%9F%91%8B+I'm+Anmol+Patel;Senior+Software+Engineer;Building+Scalable+Distributed+Systems;4%2B+Years+of+Engineering+Excellence" alt="Typing SVG" />
 </h1>
 
 <p align="center">
@@ -129,12 +129,18 @@ I'm a **Senior Software Engineer** at **Airpay Payment Services** with 4+ years 
 ## 📊 GitHub Stats
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=AdamParker19&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=AdamParker19&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+  <a href="https://github.com/AdamParker19">
+    <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api?username=AdamParker19&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" alt="GitHub Stats" height="165"/>
+  </a>
+  <a href="https://github.com/AdamParker19">
+    <img src="https://github-readme-stats-git-masterrstaa-rickstaa.vercel.app/api/top-langs/?username=AdamParker19&layout=compact&theme=tokyonight&hide_border=true" alt="Top Languages" height="165"/>
+  </a>
 </p>
 
 <p align="center">
-  <img src="https://github-readme-streak-stats.herokuapp.com/?user=AdamParker19&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  <a href="https://github.com/AdamParker19">
+    <img src="https://streak-stats.demolab.com/?user=AdamParker19&theme=tokyonight&hide_border=true" alt="GitHub Streak"/>
+  </a>
 </p>
 
 ---
