@@ -24,6 +24,7 @@ I'm a **Senior Software Engineer** at **Airpay Payment Services** with 4+ years 
 ## 🛠️ Technical Skills
 
 ### Languages
+
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 ![Go](https://img.shields.io/badge/Go-00ADD8?style=for-the-badge&logo=go&logoColor=white)
@@ -32,6 +33,7 @@ I'm a **Senior Software Engineer** at **Airpay Payment Services** with 4+ years 
 ![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus&logoColor=white)
 
 ### Frameworks & Runtime
+
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Spring Boot](https://img.shields.io/badge/Spring_Boot-6DB33F?style=for-the-badge&logo=springboot&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=for-the-badge&logo=fastapi&logoColor=white)
@@ -42,6 +44,7 @@ I'm a **Senior Software Engineer** at **Airpay Payment Services** with 4+ years 
 ![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 
 ### Databases & Storage
+
 ![PostgreSQL](https://img.shields.io/badge/PostgreSQL-316192?style=for-the-badge&logo=postgresql&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![Redis](https://img.shields.io/badge/Redis-DC382D?style=for-the-badge&logo=redis&logoColor=white)
@@ -50,6 +53,7 @@ I'm a **Senior Software Engineer** at **Airpay Payment Services** with 4+ years 
 ![Cassandra](https://img.shields.io/badge/Cassandra-1287B1?style=for-the-badge&logo=apachecassandra&logoColor=white)
 
 ### Cloud & DevOps
+
 ![AWS](https://img.shields.io/badge/AWS-232F3E?style=for-the-badge&logo=amazonwebservices&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=for-the-badge&logo=kubernetes&logoColor=white)
@@ -57,12 +61,14 @@ I'm a **Senior Software Engineer** at **Airpay Payment Services** with 4+ years 
 ![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
 
 ### Message Queues & Architecture
+
 ![Apache Kafka](https://img.shields.io/badge/Apache_Kafka-231F20?style=for-the-badge&logo=apachekafka&logoColor=white)
 ![RabbitMQ](https://img.shields.io/badge/RabbitMQ-FF6600?style=for-the-badge&logo=rabbitmq&logoColor=white)
 ![GraphQL](https://img.shields.io/badge/GraphQL-E10098?style=for-the-badge&logo=graphql&logoColor=white)
 ![gRPC](https://img.shields.io/badge/gRPC-244c5a?style=for-the-badge&logo=google&logoColor=white)
 
 ### AI & Machine Learning
+
 ![OpenAI](https://img.shields.io/badge/OpenAI-412991?style=for-the-badge&logo=openai&logoColor=white)
 ![Scikit Learn](https://img.shields.io/badge/Scikit_Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white)
 ![LangChain](https://img.shields.io/badge/LangChain-1C3C3C?style=for-the-badge&logo=langchain&logoColor=white)
@@ -114,6 +120,18 @@ I'm a **Senior Software Engineer** at **Airpay Payment Services** with 4+ years 
 ---
 
 ## 🌐 Open Source Contributions
+
+<a href="https://github.com/microsoft/ai-agents-for-beginners">
+  <img src="https://img.shields.io/badge/Microsoft-AI_Agents_for_Beginners-0078D4?style=for-the-badge&logo=microsoft&logoColor=white"/>
+</a>
+<a href="https://github.com/microsoft/ai-agents-for-beginners/pull/435">
+  <img src="https://img.shields.io/badge/PR_%23435-Merged-success?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+<a href="https://github.com/microsoft/ai-agents-for-beginners/pull/433">
+  <img src="https://img.shields.io/badge/PR_%23433-Merged-success?style=for-the-badge&logo=github&logoColor=white"/>
+</a>
+
+**Microsoft AI Agents for Beginners** - Fixed .NET sample compilation issues and created unique chapter-specific implementations demonstrating agentic design patterns with multi-tool orchestration.
 
 <a href="https://github.com/Kavya-24/sandshrew">
   <img src="https://img.shields.io/badge/Sandshrew-Contributor-success?style=for-the-badge&logo=python&logoColor=white"/>
