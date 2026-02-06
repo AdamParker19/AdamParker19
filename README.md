@@ -133,14 +133,14 @@ I'm a **Senior Software Engineer** at **Airpay Payment Services** with 4+ years 
 
 **Microsoft AI Agents for Beginners** - Fixed .NET sample compilation issues and created unique chapter-specific implementations demonstrating agentic design patterns with multi-tool orchestration.
 
-<a href="https://github.com/Kavya-24/sandshrew">
-  <img src="https://img.shields.io/badge/Sandshrew-Contributor-success?style=for-the-badge&logo=python&logoColor=white"/>
+<a href="https://github.com/langchain-ai/langchainjs">
+  <img src="https://img.shields.io/badge/LangChain.js-Contributor-121212?style=for-the-badge&logo=langchain&logoColor=white"/>
 </a>
-<a href="https://pypi.org/project/sandshrew/">
-  <img src="https://img.shields.io/badge/PyPI-Published-blue?style=for-the-badge&logo=pypi&logoColor=white"/>
+<a href="https://github.com/langchain-ai/langchainjs/pull/9763">
+  <img src="https://img.shields.io/badge/PR_%239763-Merged-success?style=for-the-badge&logo=github&logoColor=white"/>
 </a>
 
-**Sandshrew** - Lightweight Python library for LLM provider-agnostic tool call execution with decorator-based approach, supporting sequential and parallel execution.
+**LangChain.js** - Fixed a critical model provider resolution bug for Google Vertex AI by resolving class name collisions in dynamic imports.
 
 ---
 
