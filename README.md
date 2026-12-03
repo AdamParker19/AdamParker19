@@ -12,7 +12,7 @@
 
 ## 👨‍💻 About Me
 
-I'm a **Senior Software Engineer** at **Airpay Payment Services** with 4+ years of experience building scalable fintech and enterprise solutions. I specialize in polyglot microservices architectures, distributed systems, and real-time data processing.
+I'm a **Senior Software Engineer** at **REDACTED** (NDA) with 4+ years of experience building scalable fintech and enterprise solutions. I specialize in polyglot microservices architectures, distributed systems, and real-time data processing.
 
 - 🔭 Currently architecting **fintech microservices** serving 500K+ users across emerging markets
 - 🌱 Exploring **AI/ML integration** with production systems
